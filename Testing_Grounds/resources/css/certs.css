@@ -1,0 +1,41 @@
+.title{
+	text-align: center;
+	color: #800517;
+	padding: 50px 0px;
+}
+.navbar{
+	background-color: white;
+	position: fixed;
+	top: 0;
+	width: 100%;
+	z-index: 9999;
+}
+
+.navbar li {
+	display: inline-block;
+	padding: 10px 20px;
+}
+
+.navbar a {
+	text-decoration: none;
+	color: black;
+}
+
+* {
+  	font-family: Helvetica, Arial, sans-serif;
+}
+
+
+h1 {
+  	color: SeaGreen;
+	text-align: center;
+}
+
+p, 
+li {
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+}

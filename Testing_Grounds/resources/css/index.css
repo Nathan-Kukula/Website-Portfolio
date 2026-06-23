@@ -1,0 +1,103 @@
+.title{
+	text-align: center;
+	color: #800517;
+}
+
+.navbar{
+	background-color: white;
+	background-
+	position: fixed;
+	top: 0;
+	width: 100%;
+	z-index: 9999;
+}
+
+.navbar li {
+	display: inline-block;
+	padding: 10px 20px;
+}
+
+.navbar a {
+	text-decoration: none;
+	color: black;
+}
+
+.obj {
+  	background-color: #800517;
+  	margin-top: 40px;
+  	text-align: center;
+  	padding: 40px 0;
+}
+
+.spacer {
+	padding: 20px 50px;
+}
+
+.spacer p {
+	vertical-align: middle;
+}
+
+.icons span {
+	padding: 20px 50px;
+}
+
+.icons ul {
+	list-style-type: none;
+	
+}
+.insta {
+	background-image: url('../images/instagram.png');
+	background-size: cover;
+	height: 50px;
+	width: 50px;
+	border-radius: 50%;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.twit {
+	background-image: url('../images/twitter.png');
+	background-size: cover;
+	height: 50px;
+	width: 50px;
+	border-radius: 50%;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.you {
+	background-image: url('../images/youtube.png');
+	background-size: cover;
+	height: 50px;
+	width: 50px;
+	border-radius: 50%;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+#uncle {
+  	height: 100 px;
+  	width: 100px;
+	background-size: cover;
+  	filter: drop-shadow(1px 1px 1px black);
+	padding: 2%;
+	display: inline-block;
+}
+
+* {
+  	font-family: Helvetica, Arial, sans-serif;
+}
+
+h1 {
+  	color: SeaGreen;
+	text-align: center;
+}
+
+p, 
+li {
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+}
